@@ -3,3 +3,6 @@ This repo is presenting base kernel source of dragonboard 410c with DTB modifica
 
 You can clone this as follows.
 "git clone -b gpio_reserve_k16.04 https://github.com/leapmotion/dragon410c.git"
+
+Refer to http://builds.96boards.org/releases/dragonboard410c/linaro/debian/latest/ for the info of building and flashing the kernel.
+
